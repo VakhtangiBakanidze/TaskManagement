@@ -36,7 +36,7 @@ TaskManagement.Tests/          # Unit Tests
 
 **1. პროექტის ჩამოტვირთვა**
 ```bash
-git clone https://github.com/შენი_სახელი/TaskManagement.git
+git clone https://github.com/VakhtangiBakanidze/TaskManagement.git
 cd TaskManagement
 ```
 
