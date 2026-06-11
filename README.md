@@ -21,10 +21,10 @@
 
 ## პროექტის სტრუქტურა
 TaskManagement/
-├── TaskManagement.API/            # Controllers, Validators, Middleware
-├── TaskManagement.Core/           # Entities, DTOs, Interfaces, Services
-├── TaskManagement.Infrastructure/ # DbContext, Repositories
-└── TaskManagement.Tests/          # Unit Tests
+TaskManagement.API/            # Controllers, Validators, Middleware
+TaskManagement.Core/           # Entities, DTOs, Interfaces, Services
+TaskManagement.Infrastructure/ # DbContext, Repositories
+TaskManagement.Tests/          # Unit Tests
 
 ## პროექტის გაშვება
 
