@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\TaskManagement.Infrastructure",
+    "\\TaskManagement.Infrastructure\\Migrations",
+    "\\TaskManagement.Tests",
+    "\\TaskManagement.Tests\\Services"
+  ],
+  "SelectedNode": "\\TaskManagement.Infrastructure\\Migrations\\20260611092518_InitialCreate.cs",
+  "PreviewInSolutionExplorer": false
+}

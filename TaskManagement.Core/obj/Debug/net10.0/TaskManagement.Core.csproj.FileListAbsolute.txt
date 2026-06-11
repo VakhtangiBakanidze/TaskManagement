@@ -1,0 +1,12 @@
+C:\Users\vakho\OneDrive\Desktop\TaskManagement\TaskManagement.Core\obj\Debug\net10.0\TaskManagement.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vakho\OneDrive\Desktop\TaskManagement\TaskManagement.Core\obj\Debug\net10.0\TaskManagement.Core.AssemblyInfoInputs.cache
+C:\Users\vakho\OneDrive\Desktop\TaskManagement\TaskManagement.Core\obj\Debug\net10.0\TaskManagement.Core.AssemblyInfo.cs
+C:\Users\vakho\OneDrive\Desktop\TaskManagement\TaskManagement.Core\obj\Debug\net10.0\TaskManagement.Core.csproj.CoreCompileInputs.cache
+C:\Users\vakho\OneDrive\Desktop\TaskManagement\TaskManagement.Core\bin\Debug\net10.0\TaskManagement.Core.deps.json
+C:\Users\vakho\OneDrive\Desktop\TaskManagement\TaskManagement.Core\bin\Debug\net10.0\TaskManagement.Core.dll
+C:\Users\vakho\OneDrive\Desktop\TaskManagement\TaskManagement.Core\bin\Debug\net10.0\TaskManagement.Core.pdb
+C:\Users\vakho\OneDrive\Desktop\TaskManagement\TaskManagement.Core\obj\Debug\net10.0\TaskManagement.Core.csproj.AssemblyReference.cache
+C:\Users\vakho\OneDrive\Desktop\TaskManagement\TaskManagement.Core\obj\Debug\net10.0\TaskManagement.Core.dll
+C:\Users\vakho\OneDrive\Desktop\TaskManagement\TaskManagement.Core\obj\Debug\net10.0\refint\TaskManagement.Core.dll
+C:\Users\vakho\OneDrive\Desktop\TaskManagement\TaskManagement.Core\obj\Debug\net10.0\TaskManagement.Core.pdb
+C:\Users\vakho\OneDrive\Desktop\TaskManagement\TaskManagement.Core\obj\Debug\net10.0\ref\TaskManagement.Core.dll

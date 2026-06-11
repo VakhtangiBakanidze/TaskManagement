@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vakho\\OneDrive\\Desktop\\TaskManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{598B11B0-AF0C-3CC8-E62B-F803EDE8CFF3}|TaskManagement.Tests\\TaskManagement.Tests.csproj|c:\\users\\vakho\\onedrive\\desktop\\taskmanagement\\taskmanagement.tests\\services\\userservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{598B11B0-AF0C-3CC8-E62B-F803EDE8CFF3}|TaskManagement.Tests\\TaskManagement.Tests.csproj|solutionrelative:taskmanagement.tests\\services\\userservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{598B11B0-AF0C-3CC8-E62B-F803EDE8CFF3}|TaskManagement.Tests\\TaskManagement.Tests.csproj|c:\\users\\vakho\\onedrive\\desktop\\taskmanagement\\taskmanagement.tests\\services\\taskitemservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{598B11B0-AF0C-3CC8-E62B-F803EDE8CFF3}|TaskManagement.Tests\\TaskManagement.Tests.csproj|solutionrelative:taskmanagement.tests\\services\\taskitemservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{598B11B0-AF0C-3CC8-E62B-F803EDE8CFF3}|TaskManagement.Tests\\TaskManagement.Tests.csproj|c:\\users\\vakho\\onedrive\\desktop\\taskmanagement\\taskmanagement.tests\\services\\projectservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{598B11B0-AF0C-3CC8-E62B-F803EDE8CFF3}|TaskManagement.Tests\\TaskManagement.Tests.csproj|solutionrelative:taskmanagement.tests\\services\\projectservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{598B11B0-AF0C-3CC8-E62B-F803EDE8CFF3}|TaskManagement.Tests\\TaskManagement.Tests.csproj|c:\\users\\vakho\\onedrive\\desktop\\taskmanagement\\taskmanagement.tests\\services\\commentservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{598B11B0-AF0C-3CC8-E62B-F803EDE8CFF3}|TaskManagement.Tests\\TaskManagement.Tests.csproj|solutionrelative:taskmanagement.tests\\services\\commentservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TaskItemServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\vakho\\OneDrive\\Desktop\\TaskManagement\\TaskManagement.Tests\\Services\\TaskItemServiceTests.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Tests\\Services\\TaskItemServiceTests.cs",
+              "ToolTip": "C:\\Users\\vakho\\OneDrive\\Desktop\\TaskManagement\\TaskManagement.Tests\\Services\\TaskItemServiceTests.cs",
+              "RelativeToolTip": "TaskManagement.Tests\\Services\\TaskItemServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:03:14.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProjectServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\vakho\\OneDrive\\Desktop\\TaskManagement\\TaskManagement.Tests\\Services\\ProjectServiceTests.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Tests\\Services\\ProjectServiceTests.cs",
+              "ToolTip": "C:\\Users\\vakho\\OneDrive\\Desktop\\TaskManagement\\TaskManagement.Tests\\Services\\ProjectServiceTests.cs",
+              "RelativeToolTip": "TaskManagement.Tests\\Services\\ProjectServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:03:08.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CommentServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\vakho\\OneDrive\\Desktop\\TaskManagement\\TaskManagement.Tests\\Services\\CommentServiceTests.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Tests\\Services\\CommentServiceTests.cs",
+              "ToolTip": "C:\\Users\\vakho\\OneDrive\\Desktop\\TaskManagement\\TaskManagement.Tests\\Services\\CommentServiceTests.cs",
+              "RelativeToolTip": "TaskManagement.Tests\\Services\\CommentServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:03:00.792Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\vakho\\OneDrive\\Desktop\\TaskManagement\\TaskManagement.Tests\\Services\\UserServiceTests.cs",
+              "RelativeDocumentMoniker": "TaskManagement.Tests\\Services\\UserServiceTests.cs",
+              "ToolTip": "C:\\Users\\vakho\\OneDrive\\Desktop\\TaskManagement\\TaskManagement.Tests\\Services\\UserServiceTests.cs",
+              "RelativeToolTip": "TaskManagement.Tests\\Services\\UserServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-11T10:00:57.413Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
